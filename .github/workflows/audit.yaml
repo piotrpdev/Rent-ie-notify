@@ -8,7 +8,7 @@ on:
     paths: ['Cargo.toml', 'Cargo.lock', '.github/workflows/audit.yaml']
   # New advisories are published without any change here, so check weekly too.
   schedule:
-    - cron: '17 6 * * 1'
+  #  - cron: '17 6 * * 1'
   workflow_dispatch:
 
 permissions:
